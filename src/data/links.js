@@ -14,5 +14,10 @@ export const LINKS = {
     optimizarModelo: 'https://learn.microsoft.com/api/achievements/share/es-es/GianellaAguilarAlvarez-6604/U7VYNB73?sharingId=82E8680BA69A242D',
     mejorarDisenos: 'https://learn.microsoft.com/api/achievements/share/es-es/GianellaAguilarAlvarez-6604/U7VYFEF3?sharingId=82E8680BA69A242D',
     realizarAnalisis: 'https://learn.microsoft.com/api/achievements/share/es-es/GianellaAguilarAlvarez-6604/FEKV2M6X?sharingId=82E8680BA69A242D',
+    protegerDatos: 'https://learn.microsoft.com/api/achievements/share/es-es/GianellaAguilarAlvarez-6604/BU86NCVD?sharingId=82E8680BA69A242D',
+    administrarEspacios: 'https://learn.microsoft.com/api/achievements/share/es-es/GianellaAguilarAlvarez-6604/WMPZBYHN?sharingId=82E8680BA69A242D',
+    modelosSemanticos: 'https://learn.microsoft.com/api/achievements/share/es-es/GianellaAguilarAlvarez-6604/WMPZBBMN?sharingId=82E8680BA69A242D',
+    crearPaneles: 'https://learn.microsoft.com/api/achievements/share/es-es/GianellaAguilarAlvarez-6604/U7VYPV43?sharingId=82E8680BA69A242D',
+    configurarModeloSemantico: 'https://learn.microsoft.com/api/achievements/share/es-es/GianellaAguilarAlvarez-6604/NQ42JU4F?sharingId=82E8680BA69A242D',
   }
 }

@@ -83,6 +83,46 @@ const achievements = [
     description: 'Análisis de datos e interpretación de indicadores clave.',
     color: 'linear-gradient(135deg, #14b8a6 0%, #0ea5e9 100%)',
   },
+  {
+    title: 'Proteger el acceso a los datos en Power BI',
+    url: LINKS.achievements.protegerDatos,
+    image: '/logro-11.png',
+    icon: 'bi-shield-lock',
+    description: 'Seguridad y control de acceso a los datos en Power BI.',
+    color: 'linear-gradient(135deg, #ef4444 0%, #f43f5e 100%)',
+  },
+  {
+    title: 'Administrar espacios de trabajo en el servicio Power BI',
+    url: LINKS.achievements.administrarEspacios,
+    image: '/logro-12.png',
+    icon: 'bi-folder2-open',
+    description: 'Gestión de espacios de trabajo y colaboración en equipo.',
+    color: 'linear-gradient(135deg, #8b5cf6 0%, #6366f1 100%)',
+  },
+  {
+    title: 'Administrar modelos semánticos en Power BI',
+    url: LINKS.achievements.modelosSemanticos,
+    image: '/logro-13.png',
+    icon: 'bi-database-gear',
+    description: 'Administración y mantenimiento de modelos semánticos.',
+    color: 'linear-gradient(135deg, #0ea5e9 0%, #06b6d4 100%)',
+  },
+  {
+    title: 'Crear paneles en Power BI',
+    url: LINKS.achievements.crearPaneles,
+    image: '/logro-14.png',
+    icon: 'bi-grid-1x2',
+    description: 'Creación de paneles con visualizaciones destacadas.',
+    color: 'linear-gradient(135deg, #f59e0b 0%, #eab308 100%)',
+  },
+  {
+    title: 'Configurar un modelo semántico',
+    url: LINKS.achievements.configurarModeloSemantico,
+    image: '/logro-15.png',
+    icon: 'bi-gear-wide-connected',
+    description: 'Configuración de modelos semánticos para el análisis.',
+    color: 'linear-gradient(135deg, #10b981 0%, #14b8a6 100%)',
+  },
 ]
 
 function Achievements() {
