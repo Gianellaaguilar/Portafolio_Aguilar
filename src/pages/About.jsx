@@ -10,7 +10,7 @@ function About() {
   ]
 
   return (
-    <section className="page-section py-5 bg-light">
+    <section className="page-section py-5">
       <div className="container">
         <div className="section-header">
           <h2 className="fw-bold">Sobre mí</h2>

@@ -51,7 +51,7 @@ function Home() {
         </div>
       </header>
 
-      <section id="content" className="py-5 bg-light">
+      <section id="content" className="py-5 bg-section">
         <div className="container">
           <div className="row g-4">
             {cards.map((card, index) => (

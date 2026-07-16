@@ -1,8 +1,10 @@
 import { NavLink } from 'react-router-dom'
+import { useTheme } from '../context/ThemeContext.jsx'
 
 
 
 function Navbar() {
+  const { theme, toggleTheme } = useTheme()
 
   const navItems = [
     { to: '/', label: 'Inicio', icon: 'bi-house-door' },
@@ -48,6 +50,13 @@ function Navbar() {
               </li>
 
             ))}
+
+            <li className="nav-item">
+              <button className="btn btn-link nav-link" onClick={toggleTheme} aria-label="Cambiar tema">
+                <i className={`bi ${theme === 'dark' ? 'bi-moon-fill' : 'bi-sun-fill'} me-1`}></i>
+                {theme === 'dark' ? 'Oscuro' : 'Claro'}
+              </button>
+            </li>
 
           </ul>
 

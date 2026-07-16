@@ -5,7 +5,7 @@ function DashboardPowerBI() {
   const tags = ['Power BI', 'Data Modeling', 'DAX', 'Data Visualization']
 
   return (
-    <section className="page-section py-5 bg-light">
+    <section className="page-section py-5">
       <div className="container">
         <div className="section-header" data-aos="fade-up">
           <h2 className="fw-bold">Dashboard Power BI</h2>

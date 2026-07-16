@@ -129,7 +129,7 @@ function Achievements() {
   const [selected, setSelected] = useState(null)
 
   return (
-    <section className="page-section py-5 bg-light">
+    <section className="page-section py-5">
       <div className="container">
         <div className="section-header" data-aos="fade-up">
           <h2 className="fw-bold">Logros Microsoft Learn</h2>
@@ -174,8 +174,8 @@ function Achievements() {
             onClick={() => setSelected(null)}
           >
             <div
-              className="bg-white rounded-4 shadow-lg p-4 text-center mx-3"
-              style={{ maxWidth: '760px', width: '100%' }}
+              className="rounded-4 shadow-lg p-4 text-center mx-3"
+              style={{ maxWidth: '760px', width: '100%', backgroundColor: 'var(--card-bg)', color: 'var(--body-color)' }}
               onClick={(e) => e.stopPropagation()}
             >
               <div className="d-flex justify-content-end">

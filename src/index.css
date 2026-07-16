@@ -6,6 +6,26 @@
   --dark-color: #1e1b4b;
   --light-bg: #f5f3ff;
   --transition: all 0.3s ease;
+
+  --body-bg: #f8f9fa;
+  --body-color: #212529;
+  --card-bg: #ffffff;
+  --section-bg: #f8f9fa;
+  --glass-bg: rgba(255, 255, 255, 0.95);
+  --glass-border: rgba(0, 0, 0, 0.05);
+  --muted-color: #6c757d;
+  --info-bg: rgba(139, 92, 246, 0.08);
+}
+
+[data-bs-theme="dark"] {
+  --body-bg: #0f0a1a;
+  --body-color: #f8f9fa;
+  --card-bg: #1a1525;
+  --section-bg: #0f0a1a;
+  --glass-bg: rgba(26, 21, 37, 0.95);
+  --glass-border: rgba(255, 255, 255, 0.08);
+  --muted-color: #a1a1aa;
+  --info-bg: rgba(139, 92, 246, 0.15);
 }
 
 html {
@@ -14,8 +34,10 @@ html {
 
 body {
   font-family: 'Poppins', sans-serif;
-  color: #333;
+  background-color: var(--body-bg);
+  color: var(--body-color);
   line-height: 1.65;
+  transition: var(--transition);
 }
 
 h1, h2, h3, h4, h5, h6 {
@@ -24,6 +46,27 @@ h1, h2, h3, h4, h5, h6 {
 
 h1, h2, h3, h4, h5, h6 {
   font-weight: 700;
+}
+
+.text-muted {
+  color: var(--muted-color) !important;
+}
+
+.card {
+  background-color: var(--card-bg);
+  color: var(--body-color);
+}
+
+.list-group-item,
+.page-link,
+.page-item.disabled .page-link {
+  background-color: var(--card-bg);
+  color: var(--body-color);
+}
+
+.modal-content {
+  background-color: var(--card-bg);
+  color: var(--body-color);
 }
 
 .navbar {
@@ -161,6 +204,13 @@ h1, h2, h3, h4, h5, h6 {
   padding-top: 7rem;
   padding-bottom: 5rem;
   min-height: calc(100vh - 80px);
+  background-color: var(--section-bg);
+  transition: var(--transition);
+}
+
+.bg-section {
+  background-color: var(--section-bg);
+  transition: var(--transition);
 }
 
 main {
@@ -178,11 +228,12 @@ main {
 }
 
 .glass-card {
-  background: rgba(255, 255, 255, 0.95);
-  border: 1px solid rgba(0, 0, 0, 0.05);
+  background: var(--glass-bg);
+  border: 1px solid var(--glass-border);
   border-radius: 20px;
   box-shadow: 0 10px 40px rgba(0, 0, 0, 0.08);
   transition: var(--transition);
+  color: var(--body-color);
 }
 
 .glass-card:hover {
@@ -195,7 +246,7 @@ main {
   height: 180px;
   object-fit: cover;
   border-radius: 50%;
-  border: 5px solid white;
+  border: 5px solid var(--card-bg);
   box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
 }
 
@@ -205,7 +256,7 @@ main {
   gap: 1rem;
   padding: 1rem;
   border-radius: 12px;
-  background: rgba(139, 92, 246, 0.08);
+  background: var(--info-bg);
   margin-bottom: 1rem;
 }
 
@@ -221,12 +272,12 @@ main {
   gap: 0.6rem;
   padding: 0.7rem 1.4rem;
   border-radius: 16px;
-  background: white;
+  background: var(--card-bg);
   border: 2px solid rgba(139, 92, 246, 0.15);
   box-shadow: 0 6px 18px rgba(139, 92, 246, 0.1);
   font-weight: 600;
   font-size: 0.95rem;
-  color: #4c1d95;
+  color: var(--primary-color);
   margin: 0.4rem;
   transition: var(--transition);
 }
@@ -246,9 +297,10 @@ main {
 .achievement-card {
   border: none;
   border-radius: 20px;
-  background: linear-gradient(135deg, #ffffff 0%, #f5f3ff 100%);
+  background: var(--card-bg);
   box-shadow: 0 8px 30px rgba(139, 92, 246, 0.1);
   transition: var(--transition);
+  color: var(--body-color);
 }
 
 .achievement-card:hover {
@@ -271,10 +323,11 @@ main {
 
 .dashboard-card {
   border-radius: 20px;
-  background: white;
+  background: var(--card-bg);
   box-shadow: 0 10px 40px rgba(0, 0, 0, 0.08);
   padding: 2.5rem;
   text-align: center;
+  color: var(--body-color);
 }
 
 footer {
@@ -392,6 +445,11 @@ footer a:hover {
     padding: 1rem;
     border-radius: 12px;
     margin-top: 1rem;
+  }
+
+  .navbar .btn-link {
+    padding-left: 1rem;
+    padding-right: 1rem;
   }
 }
 
